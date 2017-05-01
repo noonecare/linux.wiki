@@ -1,4 +1,4 @@
-OSI 七层(四层) 模型
+OSI 七层(四层) 模型（对于application ,presentation, session 三层的区别我分不清， 看 Eli the computer guy 的视频）
 
 - Application(应用层)
 > - http, smtp, pop3, ssh, ftp, sftp, telnet, SNMP 等等属于 Application 层
