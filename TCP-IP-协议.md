@@ -5,6 +5,7 @@ OSI 七层(四层) 模型
 - Presentation(显示层)
 > - TIFF,GIF,JPEG,PICT,ASCII,EBCDIC,encryption,MPEG,MIDI,HTML
 - Session(会话层)
+> - RPC,SQL,NFS
 - transport(传输层)
 > - tcp, udp 协议属于这一层。 tcp 协议有 windowing 操作，会把数据分成 packets, 然后把 packets 发送出去，收到 ack 之后，会接着发送 packets 直到发送完所有 packets 位置。udp 不关心 ack, 所以发送速度一般比 tcp 快。tcp 设计是考虑到网络连接可能不好；而 udp 认为网络连接很好。
 - internet(网络层)
