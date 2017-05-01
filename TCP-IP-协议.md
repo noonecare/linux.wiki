@@ -11,3 +11,7 @@ OSI 七层(四层) 模型
 - data link(连接层)
 - physical（物理层）
 > - 硬件设备(比如 switch, hub 等)有没有连接好的问题，属于这一层
+
+
+
+ICMP(ping)
