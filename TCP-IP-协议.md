@@ -1,7 +1,7 @@
 OSI 七层(四层) 模型
 
 - Application(应用层)
-> - http, smtp, pop3, ssh, ftp, sftp 等等属于 Application 层
+> - http, smtp, pop3, ssh, ftp, sftp, telnet, SNMP 等等属于 Application 层
 - Presentation(显示层)
 - Session(会话层)
 - transport(传输层)
@@ -19,4 +19,3 @@ OSI 七层(四层) 模型
 
 smbshare(?)
 
-SNMP
