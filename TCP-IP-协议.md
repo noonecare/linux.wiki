@@ -13,6 +13,7 @@ OSI 七层(四层) 模型
 > - 硬件设备(比如 switch, hub 等)有没有连接好的问题，属于这一层
 
 
+ARP(Address Resolution Protocol) 根据 IP 地址获取 Mac 的协议
 
 ICMP(ping)
 
