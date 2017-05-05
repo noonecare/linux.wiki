@@ -16,4 +16,4 @@ Bash Shell
 - 反向代理(nginx)
 - web 相关(curl, wget)
 - 打包压缩(tar)
-- 
+- Docker(持续集成)
