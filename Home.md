@@ -9,3 +9,10 @@ Bash Shell
 
 工具：
 - git
+- 文本处理(vim, awk, sed)
+- 计划任务(crontab, at)
+- 编译器(gcc/g++)
+- 反向代理(nginx)
+- web 相关(curl, wget)
+- 打包压缩(tar)
+- 
