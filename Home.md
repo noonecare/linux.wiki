@@ -6,6 +6,7 @@ Welcome to the linux wiki!
 TCP/IP 协议
 
 Bash Shell
+> - 权限
 
 工具：
 - git
