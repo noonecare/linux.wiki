@@ -19,3 +19,8 @@ Strength
 > - Simplicity
 > - Agility
 
+
+- http 就是 restful , restful 就是 http
+
+不是这样的，http 是传输协议，restful 是构建系统的架构。常用的 http api 是依据 RESTFUL 架构设计的，但是 http 可以不按照 RestFul 设计 API。同理 RestFul 也可以用其他的传输协议（比如 ftp）来实现。
+
