@@ -59,3 +59,11 @@ nfs: 在 linux 虚拟机上 执行
 mount -t nfs 10.200.200.57:/home/wangmeng /mnt/test_machine
 ```
 
+
+- TCP 为什么要三项握手，两向不行吗？（当年看书的时候，就想过这个问题，没想明白，后来给忘了，直到面试的时候，被人稳住）
+
+如果使用两向握手会导致如下情形：
+client 向 server 发送了连接请求但是因为一些原因， 这个 syn packet 经过了很长时间才到达 server， 在它到达 server 之前， client 端的人早就等得不耐烦了，早早的就 close 了 connection。 如果采用两向握手， server 端收到 syn packet, 立马向 client 端发送 syn+ack package 于是连接在 server 端建立。但是 client 端不存在这个连接， client 也不可能在关闭这个连接，于是这个连接永远存在，浪费大量资源。
+
+- TCP 是如何关闭连接的？
+
