@@ -71,3 +71,6 @@ Strength
 - http 中 session 和 cookie 的区别（这是一道面试题，我当时回到这道题说 session 就是会从 response 中取出 cookies 添加到 request 中的机制，其实session 很好理解，只是如果被面试官提问时，有点懵，因为感觉这个问题挺无聊的）。
 > - Session是在服务端保存的一个数据结构，用来跟踪用户的状态，这个数据可以保存在集群、数据库、文件中；
 > - Cookie是客户端保存用户信息的一种机制，用来记录用户的一些信息，也是实现Session的一种方式。
+
+
+- 认证与安全
