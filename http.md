@@ -68,3 +68,6 @@ Strength
 
 我的体会是，应该不需要记这么多的 Response Code, 会被考到的 Response Code 机会都是对应 HTTP 中重要方面知识的 response code。我被考到过 ： 302 是跳转， 304 是关于 cache 的，表示资源没有被修改过。401 是关于安全认证的，表示请求没有被 authorized。
 
+- http 中 session 和 cookie 的区别（这是一道面试题，我当时回到这道题说 session 就是会从 response 中取出 cookies 添加到 request 中的机制，其实session 很好理解，只是如果被面试官提问时，有点懵，因为感觉这个问题挺无聊的）。
+> - Session是在服务端保存的一个数据结构，用来跟踪用户的状态，这个数据可以保存在集群、数据库、文件中；
+> - Cookie是客户端保存用户信息的一种机制，用来记录用户的一些信息，也是实现Session的一种方式。
