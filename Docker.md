@@ -33,8 +33,14 @@ docker rm bob_the_container
 # image
 ## image 就像镜像，从镜像中可以制造出统一的执行环境
 ## 创建镜像
-### 
+### commit
+
+### docker file
+
 ## 搜索镜像
+```shell
+docker search 
+```
 ## 查看镜像
 - registry
 - port map
