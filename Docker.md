@@ -6,6 +6,9 @@
 
 - FROM
 > - 一般是从一个操作系统开始制造执行环境
+- USER
+- WORKDIR
+- RUN
 - CMD
 - ENTRYPOINT
 - ENVIROMENT
@@ -13,14 +16,10 @@
 - COPY
 - COLUMN
 > - 我举个场景，就是虚拟环境需要使用 Hive 查询一组数据，这组数据在 宿主主机上，如果你再在 docker container 中复制这样一份数据，浪费磁盘又浪费时间。所以你可以把宿主的文件挂载到 docker 虚拟机的指定目录下。这就是 column。
-
-
-
-
+- PROT Mapping
 
 
 - registry
-- port map
-- column
+> - 只要知道 docker pull 是从 registry 向本地下载 images, docker push 是把本地的 images 上传到远程 registry 即可。
 
-- 远程
+
