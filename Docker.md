@@ -23,3 +23,4 @@
 > - 只要知道 docker pull 是从 registry 向本地下载 images, docker push 是把本地的 images 上传到远程 registry 即可。
 
 
+最好直接用 pycharm 写 Dockerfile, 有自动补全的功能，大致记一下 Dockerfile 的 instructions 即可。
