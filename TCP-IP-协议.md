@@ -67,3 +67,8 @@ client 向 server 发送了连接请求但是因为一些原因， 这个 syn pa
 
 - TCP 是如何关闭连接的？
 
+
+- DNS
+/etc/hosts 文件记录了域名和IP 的对应
+/etc/resolv.conf 
+对于常用的 linux 命令，可以使用 man 查看如何使用。比如 man grep。我没有想到的是对于常用的配置文件也可以这样查询。比如 man hosts, man resolv.conf 等。如果有那个配置文件，你不会使用不妨用 man 查查看。
