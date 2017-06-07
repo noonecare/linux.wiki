@@ -2,6 +2,6 @@
 
 - 乐观锁 和 悲观锁
 
-- index
+- [index](https://www.tutorialspoint.com/mysql/mysql-indexes.htm)
 
-- 事务
+- 事务 Transaction
