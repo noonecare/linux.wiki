@@ -73,6 +73,6 @@ client 向 server 发送了连接请求但是因为一些原因， 这个 syn pa
 /etc/resolv.conf 
 
 nameserver 表示 DNS 服务器的 IP
-search 举个例子 如果 search 的值为 com 那么DNS 在解析 github 域名时，其实解析的是 github.com。
+search 举个例子 如果 search 的值为 com 那么DNS 在解析 github 域名或者 github.com 时，其实解析的都是 github.com。
 
 对于常用的 linux 命令，可以使用 man 查看如何使用。比如 man grep。我没有想到的是对于常用的配置文件也可以这样查询。比如 man hosts, man resolv.conf 等。如果有那个配置文件，你不会使用不妨用 man 查查看。
