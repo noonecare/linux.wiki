@@ -4,4 +4,4 @@
 
 - [index](https://www.tutorialspoint.com/mysql/mysql-indexes.htm)
 
-- 事务 Transaction
+- [事务 Transaction](https://www.tutorialspoint.com/mysql/mysql-transactions.htm) 只有 InnoDB， GEMINI 和 BDB 的表是支持事务操作的，你建表时，应当指明表的 type。
