@@ -25,4 +25,4 @@
 
 最好直接用 pycharm 写 Dockerfile, 有自动补全的功能，大致记一下 Dockerfile 的 instructions 即可。
 
-在使用 docker 时，我遇到这样一个问题，docker 提供 jenkins 服务。但是我只能在当前 container 中访问 jenkins。后来我懂了，是因为我没有开发 docker 的 port（正是 Dockerfile 中 expose 命令做的事儿），开发 port 只能在创建 container 时做，对于已经在运行的 container 你没法改变它开发的 port。
+在使用 docker 时，我遇到这样一个问题，docker 提供 jenkins 服务。但是我只能在当前 container 中访问 jenkins。后来我懂了，是因为我没有开放 docker 的 port（正是 Dockerfile 中 expose 命令做的事儿），开放 port 只能在创建 container 时做，对于已经在运行的 container 你没法改变它开发的 port。
