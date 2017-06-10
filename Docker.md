@@ -30,9 +30,17 @@
 
 multi-container application stack
 
-我一直认为 container 是个沙箱，主要是为了隔离各个应用。但是实际上很多 container 就包含一个服务，然后可以通过 link 和 volumes 的方式把多个 containers 串在一起提供服务。查看[The Docker Book 第 6 章中 nodejs 的代码]()
+我一直认为 container 是个沙箱，主要是为了隔离各个应用。但是实际上很多 container 就包含一个服务，然后可以通过 link 和 volumes 的方式把多个 containers 串在一起提供服务。查看[The Docker Book 第 6 章中 nodejs 的代码](), 在连接 container 时，有两个重要的概念。
 
-[Docker RestFul API]()
+- link
+
+创建 Container（称为 A） 时，可以指定 --link B，这样 B 中 port 对于 A 是开放的。而且在 A 中会多出一些环境变量，这些环境变量以 B_ 开头其实是 B container 环境变量。除此之外， A 的 /etc/hosts 文件中会有 B ip_address 的记录（这样 A 可以通过 B container 的别名与 B 沟通）
+
+- volume
+
+共享文件用的
+
+Docker RestFul API
 
 Docker 有套 RestFulAPI 的接口（和 Docker 的 CMD 指定完成相同的功能）。这样，我们就可以远程的调用，使用各种语言调用 Docker。
 
