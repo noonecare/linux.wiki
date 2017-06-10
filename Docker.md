@@ -26,3 +26,17 @@
 最好直接用 pycharm 写 Dockerfile, 有自动补全的功能，大致记一下 Dockerfile 的 instructions 即可。
 
 在使用 docker 时，我遇到这样一个问题，docker 提供 jenkins 服务。但是我只能在当前 container 中访问 jenkins。后来我懂了，是因为我没有开放 docker 的 port（正是 Dockerfile 中 expose 命令做的事儿），开放 port 只能在创建 container 时做，对于已经在运行的 container 你没法改变它开发的 port。
+
+
+multi-container application stack
+
+我一直认为 container 是个沙箱，主要是为了隔离各个应用。但是实际上很多 container 就包含一个服务，然后可以通过 link 和 volumes 的方式把多个 containers 串在一起提供服务。查看[The Docker Book 第 6 章中 nodejs 的代码]()
+
+
+[持续集成](http://www.ruanyifeng.com/blog/2015/09/continuous-integration.html)
+
+软件工程中共性的问题：版本控制，测试，部署。
+持续集成指的是自动化的机制使得团队中每个人的分支可以安全的（一般是通过尽可能多的自动测试来保证安全）合并到 develop, master, release 分支。
+除了持续集成，还有持续交付，持续部署的概念。在我眼中这两个概念是一致。就是可以自动地安全地提供可执行代码给客户（为了给用户提供统一的使用接口，常常使用连接文件，连接文件执行不同的版本，这样就可以方便的在不同版本之间切换）使用，出现问题可以安全快速地回滚到之前的版本。
+
+明显要实现自动化就需要工具，实现持续集成的工具有很多比如 TeamCity, jenkins。为了部署这些工具肯定会用到 docker, 为了版本控制，肯定会用到 CVS(常见是 git)。
