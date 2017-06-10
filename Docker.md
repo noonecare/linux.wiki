@@ -32,6 +32,9 @@ multi-container application stack
 
 我一直认为 container 是个沙箱，主要是为了隔离各个应用。但是实际上很多 container 就包含一个服务，然后可以通过 link 和 volumes 的方式把多个 containers 串在一起提供服务。查看[The Docker Book 第 6 章中 nodejs 的代码]()
 
+[Docker RestFul API]()
+
+Docker 有套 RestFulAPI 的接口（和 Docker 的 CMD 指定完成相同的功能）。这样，我们就可以远程的调用，使用各种语言调用 Docker。
 
 [持续集成](http://www.ruanyifeng.com/blog/2015/09/continuous-integration.html)
 
