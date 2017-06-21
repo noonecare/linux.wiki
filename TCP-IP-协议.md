@@ -75,3 +75,15 @@ client 向 server 发送了连接请求但是因为一些原因， 这个 syn pa
 > - search 举个例子 如果 search 的值为 com 那么DNS 在解析 github 域名或者 github.com 时，其实解析的都是 github.com。
 
 对于常用的 linux 命令，可以使用 man 查看如何使用。比如 man grep。我没有想到的是对于常用的配置文件也可以这样查询。比如 man hosts, man resolv.conf 等。如果有那个配置文件，你不会使用不妨用 man 查查看。
+
+
+### 抓包工具
+
+- fiddler
+> - fiddler 是 127.0.0.1:8888 端口的代理服务器，如果设置浏览器的代理服务器为 127.0.0.1:8888 那么 fiddler 就可以侦听浏览器所有会话。fiddler 作为抓包工具最好地方是可以搜索，比如在窗口的左下角有 QUICKExec 。
+- tcpdump
+> - tcpdump 侦听从有 packet, 这样会有很多很多的 packet, 所以 tcpdump 中有很多过滤 packet 的 options, 方便只查看你感兴趣的packet。
+> - tcpdump 的过滤条件支持 and or not 的逻辑组合。
+> - 不明白为什么 tcpdump 支持侦听从 host A（不是 localhost） 到 host B(不是 localhost)的 packet, 
+- chrome
+- dd
