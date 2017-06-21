@@ -19,3 +19,7 @@ Bash Shell
 - Docker(持续集成)
 - [project build tool](https://github.com/noonecare/linux/wiki/Project-Build-Tools)
 - netcat
+- split, for example
+```shell
+split -l 123994 jd_comment -d jd_comment_
+```
