@@ -23,3 +23,4 @@ Bash Shell
 ```shell
 split -l 123994 jd_comment -d jd_comment_
 ```
+- getopt， getopt 是用来简单编译 option 的（option 就是以 -, -- 开头的，比如 bash 命令中的 ls -l 中的 -l 就是 option）。
