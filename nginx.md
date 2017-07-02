@@ -21,7 +21,7 @@ nginx -s reload
 
 编译 nginx (nginx 添加新的 module 时，需要重新编译，有很多编译选项)，比较复杂，用到的时候再研究。
 
-nignx 通过简单的编译 /etc/nginx.conf 配置文件就可以配置出各种各样不同功能的 nginx 服务器。下面给几个简单的例子（也是nginx 最常见的应用）。
+nignx 通过配置 /etc/nginx/nginx.conf 配置文件就可以配出各种各样不同功能的 nginx 服务器。下面给几个简单的例子（也是nginx 最常见的应用）。
 
 - [静态资源服务器](https://github.com/noonecare/linux/blob/master/nginx/static_file_server.conf)
 - [反向代理服务器](https://github.com/noonecare/linux/tree/master/nginx)
@@ -36,4 +36,3 @@ url path , 如果是静态资源服务器的话，根目录 root 的路径
 反向代理的话有 upstream
 日志的格式
 常用的反爬虫措施：比如限速等
-用 bashshell 语言，以及 nginx module 提供的 directive 设计逻辑
