@@ -14,7 +14,7 @@ TCP/IP 协议
 - 反向代理(nginx)
 - web 相关(curl, wget)
 - 打包压缩(tar)
-- Docker(持续集成)
+- [Docker(持续集成)](https://github.com/noonecare/linux/wiki/Docker)
 - [project build tool](https://github.com/noonecare/linux/wiki/Project-Build-Tools)
 - netcat
 - split, for example
