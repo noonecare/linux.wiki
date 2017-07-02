@@ -23,8 +23,8 @@ nginx -s reload
 
 nignx 通过简单的编译 /etc/nginx.conf 配置文件就可以配置出各种各样不同功能的 nginx 服务器。下面给几个简单的例子（也是nginx 最常见的应用）。
 
-- 静态资源服务器
-- 反向代理服务器
+- [静态资源服务器](https://github.com/noonecare/linux/blob/master/nginx/static_file_server.conf)
+- [反向代理服务器](https://github.com/noonecare/linux/tree/master/nginx)
 
 
 常用的配置项
