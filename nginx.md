@@ -61,3 +61,4 @@ url path , 如果是静态资源服务器的话，根目录 root 的路径
 反向代理的话有 upstream
 日志的格式
 常用的反爬虫措施：比如限速等
+用 bashshell 语言，以及 nginx module 提供的 directive 设计逻辑
