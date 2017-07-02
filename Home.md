@@ -5,7 +5,7 @@ TCP/IP 协议
 [Bash Shell 语法](https://github.com/noonecare/linux/wiki/bash-shell)
 
 工具：
-- git
+- [git](https://github.com/noonecare/linux/wiki/git)
 - 文本处理(vim, awk, sed)
 - 计划任务(crontab, at)
 - 编译器(gcc/g++)
