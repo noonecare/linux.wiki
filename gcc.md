@@ -6,14 +6,14 @@ gcc example.c -L example_directory -l exampleshared
 ```
 
 
-> - gcc 生成库文件
+- gcc 生成库文件
 ```
 gcc -c -fPIC exmaple.c -o example.o
 gcc example.o --shared -o example.so
 ```
 
 - make
-> - make 执行的是 MakeFile 文件，根据 MakeFile 中的语句，编译安装程序
-> - make install 是我最常用的语句
+     - make 执行的是 MakeFile 文件，根据 MakeFile 中的语句，编译安装程序
+     - make install 是我最常用的语句
 
 - cmake
