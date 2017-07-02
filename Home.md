@@ -4,6 +4,8 @@ TCP/IP 协议
 
 [Bash Shell 语法](https://github.com/noonecare/linux/wiki/bash-shell)
 
+[权限安全](https://github.com/noonecare/linux/wiki/%E6%9D%83%E9%99%90)
+
 工具：
 - [git](https://github.com/noonecare/linux/wiki/git)
 - 文本处理(vim, awk, sed)
