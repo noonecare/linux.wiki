@@ -41,6 +41,8 @@ Docker 有套 RestFulAPI 的接口（和 Docker 的 CMD 指定完成相同的功
 
 [docker compose](https://www.youtube.com/watch?v=Qw9zlE3t8Ko): docker-compose 的开发者嫌弃每次创建 container 的操作命令太长，就发明创造了 docker-compose, 把 docker run 的命令，写成配置文件。每次创建 container 只需要敲命令 docker-compose up 即可（如果要把container 放到后台执行，使用 docker-compose up -d）。每次停止 container， 只需要输入 docker-compose stop 即可。不过使用 docker-compose 就需要写 docekr-compose.yml ， docker-compose.xml 中记录了 container 之间的 link, port, volumn 内容。
 
+[kubernetes]() 
+
 [持续集成](http://www.ruanyifeng.com/blog/2015/09/continuous-integration.html)
 
 软件工程中共性的问题：版本控制，测试，部署。
