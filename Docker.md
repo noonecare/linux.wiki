@@ -45,6 +45,8 @@ Docker 有套 RestFulAPI 的接口（和 Docker 的 CMD 指定完成相同的功
 
 [持续集成](http://www.ruanyifeng.com/blog/2015/09/continuous-integration.html)
 
+[jenkins](https://www.youtube.com/watch?v=bGqS0f4Utn4)
+
 软件工程中共性的问题：版本控制，测试，部署。
 持续集成指的是自动化的机制使得团队中每个人的分支可以安全的（一般是通过尽可能多的自动测试来保证安全）合并到 develop, master, release 分支。
 除了持续集成，还有持续交付，持续部署的概念。在我眼中这两个概念是一致。就是可以自动地安全地提供可执行代码给客户（为了给用户提供统一的使用接口，常常使用连接文件，连接文件指向不同的版本，这样就可以方便的在不同版本之间切换）使用，出现问题可以安全快速地回滚到之前的版本。
